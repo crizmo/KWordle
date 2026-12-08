@@ -37,6 +37,10 @@ KWordle is a version of the popular word-guessing game Wordle, specifically desi
 4. Disconnect your Kindle.
 5. Open the **KWordle** booklet on your Kindle to start the game.
 
+## KOReader Plugin version
+
+Using KOReader? There's a native Lua port of KWordle available as a KOReader plugin: **[KWordle.koplugin](https://github.com/Pepe-PL/KWordle.koplugin)** by [Pepe-PL](https://github.com/Pepe-PL). Installation instructions are in its repository.
+
 ## How to Play
 
 1. The game selects a random 5-letter word
