@@ -19,6 +19,10 @@ KWordle is a version of the popular word-guessing game Wordle, specifically desi
 - Keyboard input support
 - Game statistics tracking
 
+## KOReader version
+
+Using KOReader? There's a native Lua port of KWordle available as a KOReader plugin: **[KWordle.koplugin](https://github.com/Pepe-PL/KWordle.koplugin)** by [Pepe-PL](https://github.com/Pepe-PL). Installation instructions are in its repository.
+
 ## How to Install
 
 1. Download the latest release from the [GitHub repository](https://github.com/crizmo/KWordle/releases).
