@@ -19,10 +19,6 @@ KWordle is a version of the popular word-guessing game Wordle, specifically desi
 - Keyboard input support
 - Game statistics tracking
 
-## KOReader version
-
-Using KOReader? There's a native Lua port of KWordle available as a KOReader plugin: **[KWordle.koplugin](https://github.com/Pepe-PL/KWordle.koplugin)** by [Pepe-PL](https://github.com/Pepe-PL). Installation instructions are in its repository.
-
 ## How to Install
 
 1. Download the latest release from the [GitHub repository](https://github.com/crizmo/KWordle/releases).
@@ -40,6 +36,10 @@ Using KOReader? There's a native Lua port of KWordle available as a KOReader plu
 3. Copy the entire `kwordle` folder and `kwordle.sh` to the **Documents** folder of your Kindle
 4. Disconnect your Kindle.
 5. Open the **KWordle** booklet on your Kindle to start the game.
+
+## KOReader Plugin version
+
+Using KOReader? There's a native Lua port of KWordle available as a KOReader plugin: **[KWordle.koplugin](https://github.com/Pepe-PL/KWordle.koplugin)** by [Pepe-PL](https://github.com/Pepe-PL). Installation instructions are in its repository.
 
 ## How to Play
 
