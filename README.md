@@ -15,7 +15,7 @@ KWordle is a version of the popular word-guessing game Wordle, specifically desi
 
 - 5-letter word guessing gameplay
 - Special indicators for letter positions that work well on black & white displays
-- Multiple languages (English, French, German, Spanish, Portuguese, Swedish, Italian, Latin, Polish)
+- Multiple languages (English, French, German, Spanish, Portuguese, Swedish, Italian, Latin, Polish, Indonesian)
 - Keyboard input support
 - Game statistics tracking
 
@@ -94,3 +94,4 @@ Check Github for word lists on different languages, like [Hugo0's Wordle repo](h
   - Italian: [Napolux](https://github.com/napolux/paroleitaliane)
   - Latin: [LatinWord Net](https://github.com/latinwordnet/latinwordnet-archive)
   - Polish: [Pepe-PL](https://github.com/Pepe-PL) ([Hugo0/wordle](https://github.com/Hugo0/wordle), [SJP.pl](https://sjp.pl/), [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords))
+  - Indonesian: [naksuu24](https://github.com/naksuu24/KWordle_Indonesian)
