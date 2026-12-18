@@ -59,11 +59,11 @@ function initGame() {
   if (!wordList || wordList.length === 0) {
     log(
       "Warning: Word list not loaded! Length: " +
-        (wordList ? wordList.length : "undefined"),
+        (wordList ? wordList.length : "undefined")
     );
   } else {
     log(
-      "Word list loaded successfully with " + wordList.length + " languages.",
+      "Word list loaded successfully with " + wordList.length + " languages."
     );
     if (
       wordList.length < gameState.language ||
@@ -74,7 +74,7 @@ function initGame() {
       log(
         "Word list for the selected contains " +
           wordList[gameState.language].length +
-          " words",
+          " words"
       );
     }
   }
@@ -150,7 +150,7 @@ function selectRandomWord() {
   }
 
   var randomIndex = Math.floor(
-    Math.random() * wordList[gameState.language].length,
+    Math.random() * wordList[gameState.language].length
   );
   gameState.targetWord = wordList[gameState.language][randomIndex];
   log("Target word selected: " + gameState.targetWord);
