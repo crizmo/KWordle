@@ -12,7 +12,7 @@ var gameState = {
   message: ""
 };
 
-const languageList = ["English", "French", "German", "Spanish", "Portuguese", "Swedish", "Italian", "Latin", "Polish"];
+const languageList = ["English", "French", "German", "Spanish", "Portuguese", "Swedish", "Italian", "Latin", "Polish", "Indonesian"];
 
 const states={
   empty: 0,

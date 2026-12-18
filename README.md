@@ -1,8 +1,9 @@
 # KWordle
 
-Wordle for Kindle e-readers.<br />
-<img width="400" height="500" alt="image" src="assets/screenshot.png" />
-    <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/89540ffc-2088-4f85-8004-1c198233a358" />
+Wordle for Kindle e-readers.`<br />`
+`<img width="400" height="500" alt="image" src="assets/screenshot.png" />`
+    `<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/89540ffc-2088-4f85-8004-1c198233a358" />`
+
 <p>
   <a href="https://ko-fi.com/kurizu" target="_blank">
     <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" />
@@ -68,6 +69,7 @@ In order to add a new language, you need 2 lists: the guessing word list and the
 If the language contains accented characters (like "é", "ç" etc.), replace them with the non-accented variants ("e", "c" etc.)
 
 Arrange the 2 lists in the following format:
+
 ```
 ["word1","word2","word3"],
 ```
@@ -78,9 +80,10 @@ Then add the language at the end of the `languageList` variable (`main.js` line 
 
 Don't forget to add the credits to the creators of the word list in the `showCredits()` function!
 
-Check Github for word lists on different languages, like [Hugo0's Wordle repo](https://github.com/Hugo0/wordle)
+Check Github for word lists on different languages, like [Hugo0&#39;s Wordle repo](https://github.com/Hugo0/wordle)
 
 ## Credits
+
 - Game by [kurizu](https://kurizu.vercel.app/)
 - Illusion engine by [Penguins184](https://github.com/polish-penguin-dev/)
 - Additional development by [kbarni](https://github.com/kbarni)
@@ -94,3 +97,4 @@ Check Github for word lists on different languages, like [Hugo0's Wordle repo](h
   - Italian: [Napolux](https://github.com/napolux/paroleitaliane)
   - Latin: [LatinWord Net](https://github.com/latinwordnet/latinwordnet-archive)
   - Polish: [Pepe-PL](https://github.com/Pepe-PL) ([Hugo0/wordle](https://github.com/Hugo0/wordle), [SJP.pl](https://sjp.pl/), [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords))
+  - Indonesia:[naksuu24](https://github.com/naksuu24/KWordle_Indonesian)
